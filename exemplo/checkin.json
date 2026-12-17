@@ -1,0 +1,11 @@
+{
+  "stress": 6,
+  "overwhelm": 5,
+  "sleepQuality": 5,
+  "energy": 5,
+  "socialSupport": 6,
+  "minutesAvailable": 15,
+  "preferences": [
+    "writing"
+  ]
+}
